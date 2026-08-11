@@ -1,0 +1,19 @@
+# creator-weekly-digest-python
+
+> Schedule and deliver a creator-commerce weekly digest to active subscribers.
+
+## What this repository proves
+
+User outcome: A compact scheduled digest workflow with subscriber selection and queue delivery.
+Use case: creator-weekly-digest
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: cron.create, queue.publish, queue.consume, queue.ack
+Runnable entry points: see README.md
+Verification sources: `test_digest.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
