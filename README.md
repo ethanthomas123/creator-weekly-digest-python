@@ -1,10 +1,10 @@
 # Send a Monday digest to active subscribers
 
-This Python example packages a creator's weekly stories for the right subscribers, schedules the webhook that kicks off the job, and moves the digest through an Infrai queue. The client uses one `INFRAI_API_KEY` and plain HTTP, so the same calling shape fits a Next.js route or a small Python worker.
+This Python example packages a creator's weekly stories for the right subscribers, schedules the webhook that starts the job, and moves the digest through an Infrai queue. The client uses one `INFRAI_API_KEY` and plain HTTP, so the same calling shape fits a Next.js route or a small Python worker.
 
 ## Start with the decision
 
-`subscribers_for_digest()` accepts subscriber records with `email`, `active`, and `last_digest`, plus the current week number. For week `18`, an active reader at week `17` gets selected; an active reader already at `18` and an inactive reader are skipped. Verify that business rule locally:
+`subscribers_for_digest()` accepts subscriber records with `email`, `active`, and `last_digest`, plus the current week number. For week `18`, an active reader at week `17` is selected; an active reader already at `18` and an inactive reader are skipped. Verify that business rule locally:
 
 ```bash
 python3 -m unittest test_digest.py
